@@ -1,0 +1,9 @@
+# Airflow Providers
+apache-airflow-providers-amazon
+apache-airflow-providers-postgres
+
+# Python Libraries for scripts
+pandas
+s3fs
+sqlalchemy
+psycopg2-binary
